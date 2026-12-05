@@ -8,11 +8,11 @@
 | --- | --- |
 | ID | `k-tech-vault-atlas` |
 | Name | K-Tech Vault Atlas |
-| Author | K-Tech Studio |
+| Author | K-Tech Lab |
 | Repo | `crossbeat461-a11y/K-Tech-Vault-Atlas`（public） |
 | LP | https://k-tech-vault-atlas-lp.vercel.app/ |
 | Community | https://obsidian.md/plugins?id=k-tech-vault-atlas |
-| Version | **1.1.0** |
+| Version | **1.1.1** |
 
 ## Privacy
 
@@ -88,9 +88,9 @@ Policy: `ROADMAP.md` が正本。
 - [x] Markdown レポートのファイル出力（0.9.0）
 - [x] HUB 記載ギャップ（1.1.0）
 
-## Ship（1.1.0）
+## Ship（1.1.1）
 
-- GitHub Release: 現行 tag は `1.1.0`
+- GitHub Release: 現行 tag は `1.1.1`（作者表記 Lab 専用パッチ）
 - LP: https://k-tech-vault-atlas-lp.vercel.app/
 - community.obsidian.md: `LISTING.md` を Edit listing に貼る
 - pending 確定: **人**（Check for new releases）

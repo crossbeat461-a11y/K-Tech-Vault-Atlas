@@ -144,7 +144,7 @@ Profile: {{profileVersion}}
 
 ## 参照 Vault（開発時）
 
-K-Tech Studio PV BOX — HUB 例:
+K-Tech Lab PV BOX — HUB 例:
 
 - `10 Drafts/Drafts.md` — フォルダ名と不一致
 - `20 Published/Published.md` — 親 HUB
