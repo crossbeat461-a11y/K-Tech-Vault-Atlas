@@ -2,7 +2,7 @@
 
 Scan folder and hub (MOC) structure in an existing vault, then fix gaps step by step from the Atlas panel.
 
-**Version 1.1.0** — [Community plugins](https://obsidian.md/plugins?id=k-tech-vault-atlas) · [LP](https://k-tech-vault-atlas-lp.vercel.app/) · [Homepage](https://k-tech-lab.vercel.app/)
+**Version 1.1.1** — [Community plugins](https://obsidian.md/plugins?id=k-tech-vault-atlas) · [LP](https://k-tech-vault-atlas-lp.vercel.app/) · [Homepage](https://k-tech-lab.vercel.app/)
 
 ## Features
 
@@ -41,4 +41,4 @@ Copy `main.js`, `manifest.json`, and `styles.css` to:
 
 ## License
 
-MIT — K-Tech Studio
+MIT — K-Tech Lab

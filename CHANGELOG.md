@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [1.1.1] — 2026-12-06
+
+### Changed
+
+- Author display name: K-Tech Studio → **K-Tech Lab** (`manifest.json`, README, settings UI). No behavior changes.
+
+### 日本語
+
+- 作者表記を K-Tech Lab に変更（機能変更なし）
+
 ## [1.1.0] — 2026-10-04
 
 ### Added

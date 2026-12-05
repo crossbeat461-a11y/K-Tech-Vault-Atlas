@@ -162,7 +162,7 @@ export class VaultAtlasSettingTab extends PluginSettingTab {
         items: [
           {
             name: "Buy Me a Coffee",
-            desc: "Support K-Tech Studio (optional)",
+            desc: "Support K-Tech Lab (optional)",
             action: () => {
               openBuyMeACoffee();
             },
@@ -592,7 +592,7 @@ export class VaultAtlasSettingTab extends PluginSettingTab {
 
     new Setting(containerEl)
       .setName("Buy Me a Coffee")
-      .setDesc("K-Tech Studio の開発を支援する（任意）")
+      .setDesc("K-Tech Lab の開発を支援する（任意）")
       .addButton((button) =>
         button.setButtonText("Buy Me a Coffee").onClick(() => {
           openBuyMeACoffee();
