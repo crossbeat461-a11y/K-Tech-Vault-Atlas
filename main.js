@@ -34,7 +34,7 @@ var import_obsidian = require("obsidian");
 
 // src/constants.ts
 var PLUGIN_NAME = "K-Tech Vault Atlas";
-var FUNDING_URL = "https://buymeacoffee.com/k_tech_studio";
+var FUNDING_URL = "https://buymeacoffee.com/k_tech_lab";
 function openBuyMeACoffee() {
   window.open(FUNDING_URL, "_blank");
 }
