@@ -2,7 +2,7 @@
 
 Scan folder and hub (MOC) structure in an existing vault, then fix gaps step by step from the Atlas panel.
 
-**Version 1.1.1** — [Community plugins](https://obsidian.md/plugins?id=k-tech-vault-atlas) · [LP](https://k-tech-vault-atlas-lp.vercel.app/) · [Homepage](https://k-techlab.com/)
+**Version 1.1.2** — [Community plugins](https://obsidian.md/plugins?id=k-tech-vault-atlas) · [LP](https://k-tech-vault-atlas-lp.vercel.app/) · [Homepage](https://k-techlab.com/)
 
 ## Features
 
